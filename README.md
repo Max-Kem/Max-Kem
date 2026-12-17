@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Max 👋
 
-<!--
-**Max-Kem/Max-Kem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Currently exploring
+- Applied AI & agentic systems
+- Workflow automation
+- Emerging technologies & business models
+- Space Economy & New Space
 
-Here are some ideas to get you started:
+### Projects
+- **Career Intelligence Agent** — AI-powered job discovery and qualification analysis.
+- **Tender Intelligence Agent** — Agentic AI for public tender assessment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+Python · LangGraph · n8n · OpenAI API · LangSmith · Streamlit · Git · Codex
