@@ -7,8 +7,9 @@
 - Space Economy & New Space
 
 ### Projects
-- **Career Intelligence Agent** — AI-powered job discovery and qualification analysis.
-- **Tender Intelligence Agent** — Agentic AI for public tender assessment.
+
+- [Career Intelligence Agent](https://github.com/Max-Kem/career-intelligence-agent-V1) — MVP for AI-powered job discovery and qualification analysis.
+- [Tender Intelligence Agent](https://github.com/Max-Kem/tender-intelligence-agent-V1) — MVP for evidence-based public tender assessment.
 
 ### Tech stack
 Python · LangGraph · n8n · OpenAI API · LangSmith · Streamlit · Git · Codex
